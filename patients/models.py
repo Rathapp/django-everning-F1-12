@@ -8,6 +8,7 @@ class patient(models.Model):
     dob = models.DateField(null=False,blank=False)
     phone = models.CharField(max_length=10,null=True,blank=True)
     address = models.CharField(max_length=150,null=True,blank=True)
+    picture = models.ImageField(upload_to="profile/",default="prifile/user.png")
     created = models.DateTimeField(auto_now_add=True)
     updated =models.DateTimeField(auto_now=True)
     is_active = models.BooleanField(default=True)
