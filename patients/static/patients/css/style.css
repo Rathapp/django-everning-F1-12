@@ -7,7 +7,7 @@
 }
 
 body {
-  background-color: whitesmoke;
+  /* background-color: whitesmoke; */
   font-family: "Roboto", sans-serif;
 }
 
@@ -28,19 +28,22 @@ ul {
 }
 ul li {
   list-style: none;
-  padding: 15px 20px;
 }
-ul li:hover {
+ul li a:hover {
   background-color: blue;
+  color: brown;
   cursor: pointer;
 }
 ul li a {
   text-decoration: none;
   color: white;
+  padding: 15px 20px;
+  display: block;
 }
-table {
-  width: 80%;
-  margin: auto;
+
+/* table {
+  width: 80%; */
+/* margin: auto;
   border: 1px solid black;
   border-spacing: 0;
   border-collapse: collapse;
@@ -48,4 +51,4 @@ table {
 table tr td {
   padding: 5px 10px;
   border: 1px solid black;
-}
+} */

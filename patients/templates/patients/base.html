@@ -25,9 +25,10 @@
         <li><a href="{% url 'home' %}">Home</a></li>
         <li><a href="{% url 'about' %}">About</a></li>
         <li><a href="{% url 'register' %}">Register</a></li>
+        <li><a href="{% url 'logout'%}">Log out</a></li>
       </ul>
 
-      {% block content %}{% endblock %}
+      {% include "patients/message.html" %} {% block content %}{% endblock %}
     </div>
   </body>
 </html>
